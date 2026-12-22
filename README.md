@@ -11,9 +11,7 @@ Cl = 1,34 a 6° y 0,62 a 0°, velocidad máxima del extradós
 1,84·V∞ (Cp mínimo −2,38), parcelas soltadas a la x del borde de
 ataque ±0,05c: arriba 0,77 c/V∞ y abajo 1,28 c/V∞ hasta el borde
 de salida. La de arriba llega antes: no hay «tiempo de tránsito
-igual».
-
-Publicación: vie 11 jun 2027 19:00 CST. Música: Air de Bach
+igual». Música: Air de Bach
 techno, clásica de dominio público sintetizada en código.
 Herramienta: Python/NumPy. Tests: `python3 -m pytest tests -q`.
 Render: `python3 render.py`.
